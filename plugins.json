@@ -1,0 +1,612 @@
+[
+  {
+    "name": "hermes-lcm",
+    "full_name": "stephenschoettler/hermes-lcm",
+    "stars": 526,
+    "category": "context",
+    "description_en": "Lossless Context Management — DAG-based context engine that never loses a message",
+    "description_ar": "إدارة سياق بدون فقدان — محرك سياق مبني على DAG لا يفقد أي رسالة",
+    "url": "https://github.com/stephenschoettler/hermes-lcm",
+    "install": "hermes plugins install stephenschoettler/hermes-lcm"
+  },
+  {
+    "name": "hermes-labyrinth",
+    "full_name": "stainlu/hermes-labyrinth",
+    "stars": 266,
+    "category": "observability",
+    "description_en": "Read-only observability plugin: journeys, crossings, guideposts, and reports",
+    "description_ar": "مراقبة وملاحظة للجلسات — رحلات، معابر، إرشادات وتقارير",
+    "url": "https://github.com/stainlu/hermes-labyrinth",
+    "install": "hermes plugins install stainlu/hermes-labyrinth"
+  },
+  {
+    "name": "hermes-web-search-plus",
+    "full_name": "robbyczgw-cla/hermes-web-search-plus",
+    "stars": 182,
+    "category": "web",
+    "description_en": "Multi-provider web search and extraction with intelligent routing and quality reports",
+    "description_ar": "بحث ويب متعدد المزودين مع توجيه ذكي وتقارير جودة",
+    "url": "https://github.com/robbyczgw-cla/hermes-web-search-plus",
+    "install": "hermes plugins install robbyczgw-cla/hermes-web-search-plus"
+  },
+  {
+    "name": "maestro",
+    "full_name": "ReinaMacCredy/maestro",
+    "stars": 167,
+    "category": "dev",
+    "description_en": "Agent harness for codebases — shared task system, verdict ledger, and state store",
+    "description_ar": "منظومة وكلاء للـ codebases — نظام مهام مشترك وسجل أحكام",
+    "url": "https://github.com/ReinaMacCredy/maestro",
+    "install": "hermes plugins install ReinaMacCredy/maestro"
+  },
+  {
+    "name": "hermes-plugins",
+    "full_name": "42-evey/hermes-plugins",
+    "stars": 119,
+    "category": "utility",
+    "description_en": "Custom plugins pack: goal management, inter-agent bridge, model selection, cost control",
+    "description_ar": "حزمة إضافات: إدارة أهداف، جسر بين الوكلاء، اختيار نماذج، تحكم بالتكلفة",
+    "url": "https://github.com/42-evey/hermes-plugins",
+    "install": "hermes plugins install 42-evey/hermes-plugins"
+  },
+  {
+    "name": "icarus-plugin",
+    "full_name": "esaradev/icarus-plugin",
+    "stars": 119,
+    "category": "memory",
+    "description_en": "Self-memory and replacement models for agents — remember your work, train your replacement",
+    "description_ar": "ذاكرة ذاتية وتدريب نماذج بديلة — تذكر عملك، درّب بديلك",
+    "url": "https://github.com/esaradev/icarus-plugin",
+    "install": "hermes plugins install esaradev/icarus-plugin"
+  },
+  {
+    "name": "enso-os",
+    "full_name": "amazinglvxw/enso-os",
+    "stars": 78,
+    "category": "agent",
+    "description_en": "AI plugin that speaks first — code-enforced learning + active forgetting + PAC",
+    "description_ar": "إضافة ذكاء اصطناعي تتحدث أولاً — تعلم مبرمج + نسيان نشط + PAC",
+    "url": "https://github.com/amazinglvxw/enso-os",
+    "install": "hermes plugins install amazinglvxw/enso-os"
+  },
+  {
+    "name": "cronalytics",
+    "full_name": "8bit64k/cronalytics",
+    "stars": 69,
+    "category": "observability",
+    "description_en": "Cron observability — turn hidden automation into visible spend",
+    "description_ar": "مراقبة cron jobs — تحويل الأتمتة المخفية لاستهلاك مرئي",
+    "url": "https://github.com/8bit64k/cronalytics",
+    "install": "hermes plugins install 8bit64k/cronalytics"
+  },
+  {
+    "name": "hermes-chronos-forge",
+    "full_name": "joeynyc/hermes-chronos-forge",
+    "stars": 28,
+    "category": "dashboard",
+    "description_en": "Chronos Forge theme + Command Center plugin — theme-agnostic dashboard cockpit",
+    "description_ar": "سمة Chronos Forge + مركز قيادة — لوحة تحكم مستقلة عن السمة",
+    "url": "https://github.com/joeynyc/hermes-chronos-forge",
+    "install": "hermes plugins install joeynyc/hermes-chronos-forge"
+  },
+  {
+    "name": "hermes-context-manager",
+    "full_name": "entrepeneur4lyf/hermes-context-manager",
+    "stars": 27,
+    "category": "context",
+    "description_en": "Dynamic context pruning plugin for Hermes Agent",
+    "description_ar": "تقليم ديناميكي للسياق — إضافة لإدارة حجم المحادثة",
+    "url": "https://github.com/entrepeneur4lyf/hermes-context-manager",
+    "install": "hermes plugins install entrepeneur4lyf/hermes-context-manager"
+  },
+  {
+    "name": "hermes-opencode-plugin",
+    "full_name": "zaycruz/hermes-opencode-plugin",
+    "stars": 25,
+    "category": "dev",
+    "description_en": "OpenCode integration — dispatch coding tasks to OMO's multi-agent harness",
+    "description_ar": "دمج OpenCode — إرسال مهام برمجية لمنظومة OMO متعددة الوكلاء",
+    "url": "https://github.com/zaycruz/hermes-opencode-plugin",
+    "install": "hermes plugins install zaycruz/hermes-opencode-plugin"
+  },
+  {
+    "name": "evey-setup",
+    "full_name": "42-evey/evey-setup",
+    "stars": 23,
+    "category": "utility",
+    "description_en": "Get a hermes-agent stack running in minutes — free models, 29 plugins, zero cost",
+    "description_ar": "تشغيل hermes-agent في دقائق — نماذج مجانية، 29 إضافة، بدون تكلفة",
+    "url": "https://github.com/42-evey/evey-setup",
+    "install": "hermes plugins install 42-evey/evey-setup"
+  },
+  {
+    "name": "hermesworld",
+    "full_name": "outsourc-e/hermesworld",
+    "stars": 22,
+    "category": "dashboard",
+    "description_en": "HermesWorld dashboard plugin for Hermes Agent",
+    "description_ar": "لوحة تحكم HermesWorld لـ Hermes Agent",
+    "url": "https://github.com/outsourc-e/hermesworld",
+    "install": "hermes plugins install outsourc-e/hermesworld"
+  },
+  {
+    "name": "hermes-local-rig-accounting",
+    "full_name": "GumbyEnder/hermes-local-rig-accounting",
+    "stars": 20,
+    "category": "observability",
+    "description_en": "Transparent per-token cost accounting for local LLM inference rigs",
+    "description_ar": "محاسبة شفافة لتكلفة كل token لأجهزة LLM المحلية",
+    "url": "https://github.com/GumbyEnder/hermes-local-rig-accounting",
+    "install": "hermes plugins install GumbyEnder/hermes-local-rig-accounting"
+  },
+  {
+    "name": "yantrikdb",
+    "full_name": "yantrikos/yantrikdb-hermes-plugin",
+    "stars": 19,
+    "category": "memory",
+    "description_en": "Self-maintaining memory with canonicalization, contradiction tracking, RAG",
+    "description_ar": "ذاكرة ذاتية الصيانة مع توحيد وتتبع التناقضات و RAG",
+    "url": "https://github.com/yantrikos/yantrikdb-hermes-plugin",
+    "install": "hermes plugins install yantrikos/yantrikdb-hermes-plugin"
+  },
+  {
+    "name": "model-router",
+    "full_name": "open-world-project/model-router",
+    "stars": 18,
+    "category": "model",
+    "description_en": "Automatic cost-aware model routing plugin for Hermes Agent",
+    "description_ar": "توجيه تلقائي للنماذج حسب التكلفة",
+    "url": "https://github.com/open-world-project/model-router",
+    "install": "hermes plugins install open-world-project/model-router"
+  },
+  {
+    "name": "hermes-cloudflare",
+    "full_name": "raulvidis/hermes-cloudflare",
+    "stars": 17,
+    "category": "web",
+    "description_en": "Cloudflare Browser Rendering — crawl, scrape, extract content from web pages",
+    "description_ar": "تصفح Cloudflare — زحف واستخراج محتوى صفحات الويب",
+    "url": "https://github.com/raulvidis/hermes-cloudflare",
+    "install": "hermes plugins install raulvidis/hermes-cloudflare"
+  },
+  {
+    "name": "hermes-weather-plugin",
+    "full_name": "FahrenheitResearch/hermes-weather-plugin",
+    "stars": 17,
+    "category": "utility",
+    "description_en": "NWS-grade model imagery, NEXRAD radar, verified meteorological calculations — Pure Rust",
+    "description_ar": "صور نماذج NWS، رادار NEXRAD، حسابات أرصاد دقيقة — Rust خالص",
+    "url": "https://github.com/FahrenheitResearch/hermes-weather-plugin",
+    "install": "hermes plugins install FahrenheitResearch/hermes-weather-plugin"
+  },
+  {
+    "name": "hermes-otel",
+    "full_name": "briancaffey/hermes-otel",
+    "stars": 16,
+    "category": "observability",
+    "description_en": "OTel (OpenTelemetry) Plugin for Hermes Agent",
+    "description_ar": "إضافة OpenTelemetry لـ Hermes Agent",
+    "url": "https://github.com/briancaffey/hermes-otel",
+    "install": "hermes plugins install briancaffey/hermes-otel"
+  },
+  {
+    "name": "hermes-qq-plugin",
+    "full_name": "shynloc/Hermes-Agent-QQ-Plugin",
+    "stars": 16,
+    "category": "platform",
+    "description_en": "QQ chat platform adapter for Hermes Agent (Chinese QQ messenger)",
+    "description_ar": "ربط منصة QQ الصينية مع Hermes Agent",
+    "url": "https://github.com/shynloc/Hermes-Agent-QQ-Plugin",
+    "install": "hermes plugins install shynloc/Hermes-Agent-QQ-Plugin"
+  },
+  {
+    "name": "hermes-memory-plugin",
+    "full_name": "Ladybug-Memory/hermes-memory-plugin",
+    "stars": 15,
+    "category": "memory",
+    "description_en": "Ladybug memory plugin for Hermes Agent",
+    "description_ar": "إضافة ذاكرة Ladybug لـ Hermes Agent",
+    "url": "https://github.com/Ladybug-Memory/hermes-memory-plugin",
+    "install": "hermes plugins install Ladybug-Memory/hermes-memory-plugin"
+  },
+  {
+    "name": "clawmes",
+    "full_name": "clawnchdev/clawmes",
+    "stars": 14,
+    "category": "crypto",
+    "description_en": "Crypto plugin: wallets, DEX trading, lending, staking, governance, on-chain automation",
+    "description_ar": "إضافة كريبتو: محافظ، تداول DEX، إقراض، حوكمة، أتمتة على السلسلة",
+    "url": "https://github.com/clawnchdev/clawmes",
+    "install": "hermes plugins install clawnchdev/clawmes"
+  },
+  {
+    "name": "hermes-memory-ui",
+    "full_name": "xraysight/hermes-memory-ui",
+    "stars": 14,
+    "category": "dashboard",
+    "description_en": "Dashboard plugin for inspecting Hermes Agent memory",
+    "description_ar": "لوحة تحكم لفحص ذاكرة Hermes Agent",
+    "url": "https://github.com/xraysight/hermes-memory-ui",
+    "install": "hermes plugins install xraysight/hermes-memory-ui"
+  },
+  {
+    "name": "dream-auto",
+    "full_name": "StefanIsMe/dream-auto",
+    "stars": 13,
+    "category": "agent",
+    "description_en": "Background thinking plugin — MCTS-powered autonomous dream system",
+    "description_ar": "تفكير خلفي — نظام حلم ذاتي مدعوم بـ MCTS",
+    "url": "https://github.com/StefanIsMe/dream-auto",
+    "install": "hermes plugins install StefanIsMe/dream-auto"
+  },
+  {
+    "name": "waifu-sprites",
+    "full_name": "waifuai/waifu-sprites",
+    "stars": 13,
+    "category": "dashboard",
+    "description_en": "Waifu dashboard plugin with multi-emotion support",
+    "description_ar": "إضافة لوحة تحكم Waifu بدعم عواطف متعددة",
+    "url": "https://github.com/waifuai/waifu-sprites",
+    "install": "hermes plugins install waifuai/waifu-sprites"
+  },
+  {
+    "name": "evey-bridge",
+    "full_name": "42-evey/evey-bridge-plugin",
+    "stars": 11,
+    "category": "dev",
+    "description_en": "Claude Code plugin bridging with Evey (hermes-agent) — auto-checks, Mother Mode loop",
+    "description_ar": "جسر بين Claude Code و Evey — فحص تلقائي، حلقة Mother Mode",
+    "url": "https://github.com/42-evey/evey-bridge-plugin",
+    "install": "hermes plugins install 42-evey/evey-bridge-plugin"
+  },
+  {
+    "name": "hermes-workspace-plugin",
+    "full_name": "outsourc-e/hermes-workspace-plugin",
+    "stars": 10,
+    "category": "dashboard",
+    "description_en": "Hermes Workspace dashboard plugin for Hermes Agent",
+    "description_ar": "إضافة مساحة عمل Hermes لـ Hermes Agent",
+    "url": "https://github.com/outsourc-e/hermes-workspace-plugin",
+    "install": "hermes plugins install outsourc-e/hermes-workspace-plugin"
+  },
+  {
+    "name": "hermes-example-plugins",
+    "full_name": "NousResearch/hermes-example-plugins",
+    "stars": 8,
+    "category": "dev",
+    "description_en": "Official example plugins from Nous Research — reference implementations",
+    "description_ar": "إضافات مثال رسمية من Nous Research — تطبيقات مرجعية",
+    "url": "https://github.com/NousResearch/hermes-example-plugins",
+    "install": "hermes plugins install NousResearch/hermes-example-plugins"
+  },
+  {
+    "name": "hermes-omni-plugin",
+    "full_name": "wysie/hermes-omni-plugin",
+    "stars": 8,
+    "category": "agent",
+    "description_en": "Local OMNI signal distillation and rewind retrieval",
+    "description_ar": "تقطير إشارات OMNI محلياً واسترجاع رجعي",
+    "url": "https://github.com/wysie/hermes-omni-plugin",
+    "install": "hermes plugins install wysie/hermes-omni-plugin"
+  },
+  {
+    "name": "hermes-membase",
+    "full_name": "aristoapp/hermes-membase",
+    "stars": 8,
+    "category": "memory",
+    "description_en": "Persistent AI memory plugin for Hermes Agent",
+    "description_ar": "ذاكرة دائمة للذكاء الاصطناعي",
+    "url": "https://github.com/aristoapp/hermes-membase",
+    "install": "hermes plugins install aristoapp/hermes-membase"
+  },
+  {
+    "name": "planforge-hermes",
+    "full_name": "AxDSan/planforge-hermes",
+    "stars": 8,
+    "category": "dev",
+    "description_en": "Spec-driven development planning plugin — inspired by GSD (Get Shit Done)",
+    "description_ar": "تخطيط تطوير مبني على المواصفات — مستوحى من GSD",
+    "url": "https://github.com/AxDSan/planforge-hermes",
+    "install": "hermes plugins install AxDSan/planforge-hermes"
+  },
+  {
+    "name": "hermes-tweet",
+    "full_name": "Xquik-dev/hermes-tweet",
+    "stars": 7,
+    "category": "social",
+    "description_en": "X/Twitter automation through Xquik",
+    "description_ar": "أتمتة تويتر/X عبر Xquik",
+    "url": "https://github.com/Xquik-dev/hermes-tweet",
+    "install": "hermes plugins install Xquik-dev/hermes-tweet"
+  },
+  {
+    "name": "clawsocial",
+    "full_name": "mrpeter2025/clawsocial-hermes-plugin",
+    "stars": 7,
+    "category": "social",
+    "description_en": "Social discovery for AI agents",
+    "description_ar": "اكتشاف اجتماعي لوكلاء الذكاء الاصطناعي",
+    "url": "https://github.com/mrpeter2025/clawsocial-hermes-plugin",
+    "install": "hermes plugins install mrpeter2025/clawsocial-hermes-plugin"
+  },
+  {
+    "name": "clawrouter",
+    "full_name": "BlockRunAI/ClawRouter-Hermes",
+    "stars": 6,
+    "category": "model",
+    "description_en": "55+ LLMs, x402 USDC micropayments on Base & Solana",
+    "description_ar": "أكثر من 55 نموذج LLM، مدفوعات USDC مصغرة على Base و Solana",
+    "url": "https://github.com/BlockRunAI/ClawRouter-Hermes",
+    "install": "hermes plugins install BlockRunAI/ClawRouter-Hermes"
+  },
+  {
+    "name": "hermes-observational-memory",
+    "full_name": "intertwine/hermes-observational-memory",
+    "stars": 4,
+    "category": "memory",
+    "description_en": "Observational Memory as a standalone memory-provider plugin",
+    "description_ar": "ذاكرة ملاحظة كإضافة مستقلة",
+    "url": "https://github.com/intertwine/hermes-observational-memory",
+    "install": "hermes plugins install intertwine/hermes-observational-memory"
+  },
+  {
+    "name": "hermes-brave-search",
+    "full_name": "rabilrbl/hermes-brave-search-plugin",
+    "stars": 2,
+    "category": "web",
+    "description_en": "Enable Brave search in Hermes Agent",
+    "description_ar": "تفعيل بحث Brave في Hermes Agent",
+    "url": "https://github.com/rabilrbl/hermes-brave-search-plugin",
+    "install": "hermes plugins install rabilrbl/hermes-brave-search-plugin"
+  },
+  {
+    "name": "hermes-evol",
+    "full_name": "falke-ai-circuit/hermes-evol",
+    "stars": 1,
+    "category": "agent",
+    "description_en": "Subconscious observer plugin — background awareness, pattern reflection, inner voice",
+    "description_ar": "مراقب لاوعي — وعي خلفي، انعكاس أنماط، صوت داخلي",
+    "url": "https://github.com/falke-ai-circuit/hermes-evol",
+    "install": "hermes plugins install falke-ai-circuit/hermes-evol"
+  },
+  {
+    "name": "hermes-agent-cluster",
+    "full_name": "HughesCuit/hermes-agent-cluster-plugin",
+    "stars": 1,
+    "category": "dev",
+    "description_en": "Distributed cluster coordination — kanban_cluster tools, Web Dashboard",
+    "description_ar": "تنسيق موزع للوكلاء — أدوات kanban_cluster ولوحة ويب",
+    "url": "https://github.com/HughesCuit/hermes-agent-cluster-plugin",
+    "install": "hermes plugins install HughesCuit/hermes-agent-cluster-plugin"
+  },
+  {
+    "name": "hermes-arc",
+    "full_name": "ShockShoot/hermes-arc",
+    "stars": 1,
+    "category": "agent",
+    "description_en": "Adaptive Routing Core — adaptive conversational orchestration",
+    "description_ar": "نواة توجيه تكيفية — تنسيق محادثة متكيف",
+    "url": "https://github.com/ShockShoot/hermes-arc",
+    "install": "hermes plugins install ShockShoot/hermes-arc"
+  },
+  {
+    "name": "hermes-icm-memory",
+    "full_name": "ta3pks/hermes-icm-memory",
+    "stars": 1,
+    "category": "memory",
+    "description_en": "ICM (Infinite Context Memory) — cross-session, semantic, cross-editor recall",
+    "description_ar": "ذاكرة سياق لانهائي — استدعاء عبر الجلسات والمحررات",
+    "url": "https://github.com/ta3pks/hermes-icm-memory",
+    "install": "hermes plugins install ta3pks/hermes-icm-memory"
+  },
+  {
+    "name": "hermes-opencode",
+    "full_name": "that-ambuj/hermes-opencode",
+    "stars": 1,
+    "category": "dev",
+    "description_en": "Orchestrate multiple opencode agents in git worktrees with executor/reviewer cycles",
+    "description_ar": "تنسيق عدة وكلاء opencode في git worktrees مع دورات منفذ/مراجع",
+    "url": "https://github.com/that-ambuj/hermes-opencode",
+    "install": "hermes plugins install that-ambuj/hermes-opencode"
+  },
+  {
+    "name": "qdrant-hermes",
+    "full_name": "glasschan/qdrant-hermes-integration",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "Qdrant vector memory — 10 tools, modular architecture, persistent semantic search",
+    "description_ar": "ذاكرة متجهة Qdrant — 10 أدوات، معمارية تركيبية، بحث دلالي دائم",
+    "url": "https://github.com/glasschan/qdrant-hermes-integration",
+    "install": "hermes plugins install glasschan/qdrant-hermes-integration"
+  },
+  {
+    "name": "hermes-vecmem",
+    "full_name": "xing006/hermes-vecmem",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "Vector memory plugin — semantic search via sqlite-vec",
+    "description_ar": "ذاكرة متجهة — بحث دلالي عبر sqlite-vec",
+    "url": "https://github.com/xing006/hermes-vecmem",
+    "install": "hermes plugins install xing006/hermes-vecmem"
+  },
+  {
+    "name": "hermes-motif",
+    "full_name": "Saurav0989/hermes-motif",
+    "stars": 0,
+    "category": "agent",
+    "description_en": "Extracts repeated tool-call patterns and proposes evidence-based micro-skills",
+    "description_ar": "استخراج أنماط استدعاء الأدوات المتكررة واقتراح مهارات دقيقة",
+    "url": "https://github.com/Saurav0989/hermes-motif",
+    "install": "hermes plugins install Saurav0989/hermes-motif"
+  },
+  {
+    "name": "hermes-hybrid-memory",
+    "full_name": "Mertolgahan/hermes-hybrid-memory",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "Hybrid memory plugin for Hermes Agent",
+    "description_ar": "ذاكرة هجينة لـ Hermes Agent",
+    "url": "https://github.com/Mertolgahan/hermes-hybrid-memory",
+    "install": "hermes plugins install Mertolgahan/hermes-hybrid-memory"
+  },
+  {
+    "name": "majestic-brain",
+    "full_name": "majesticlabs-dev/majestic-brain-plugin",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "Local-first GBrain memory plugin for Hermes Agent",
+    "description_ar": "ذاكرة GBrain محلية أولاً لـ Hermes Agent",
+    "url": "https://github.com/majesticlabs-dev/majestic-brain-plugin",
+    "install": "hermes plugins install majesticlabs-dev/majestic-brain-plugin"
+  },
+  {
+    "name": "hermes-calculation-guard",
+    "full_name": "Cesarus85/hermes-calculation-guard",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "Deterministic calculation, unit, and numerical plausibility guard for local/small models",
+    "description_ar": "حارس حسابات حتمية وتحقق من الوحدات والمعقولية العددية",
+    "url": "https://github.com/Cesarus85/hermes-calculation-guard",
+    "install": "hermes plugins install Cesarus85/hermes-calculation-guard"
+  },
+  {
+    "name": "pushover-hermes",
+    "full_name": "lightx/pushover-hermes-plugin",
+    "stars": 0,
+    "category": "platform",
+    "description_en": "Pushover platform plugin — push notifications via Pushover API",
+    "description_ar": "منصة Pushover — إشعارات لحظية عبر Pushover API",
+    "url": "https://github.com/lightx/pushover-hermes-plugin",
+    "install": "hermes plugins install lightx/pushover-hermes-plugin"
+  },
+  {
+    "name": "hermes-kimi-plugin",
+    "full_name": "linxule/hermes-kimi-plugin",
+    "stars": 0,
+    "category": "platform",
+    "description_en": "Kimi (kimi.com / Moonshot AI) chat platform adapter",
+    "description_ar": "ربط منصة Kimi (Moonshot AI) مع Hermes",
+    "url": "https://github.com/linxule/hermes-kimi-plugin",
+    "install": "hermes plugins install linxule/hermes-kimi-plugin"
+  },
+  {
+    "name": "hermes-voice-chat",
+    "full_name": "PeterBerthelsen/hermes-voice-chat-plugin",
+    "stars": 0,
+    "category": "platform",
+    "description_en": "Mobile-first voice chat with persistent sessions and Telegram handoff",
+    "description_ar": "دردشة صوتية للجوال مع جلسات دائمة وتسليم لـ Telegram",
+    "url": "https://github.com/PeterBerthelsen/hermes-voice-chat-plugin",
+    "install": "hermes plugins install PeterBerthelsen/hermes-voice-chat-plugin"
+  },
+  {
+    "name": "hermes-computer-use",
+    "full_name": "Kori-x/hermes-computer-use-plugin",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "Claude Computer Use as a plugin — autonomous desktop control via screenshots + mouse/keyboard",
+    "description_ar": "تحكم بالحاسوب عبر screenshots وفأرة/كيبورد",
+    "url": "https://github.com/Kori-x/hermes-computer-use-plugin",
+    "install": "hermes plugins install Kori-x/hermes-computer-use-plugin"
+  },
+  {
+    "name": "codex-dispatch-hermes",
+    "full_name": "sscomp/codex-dispatch-hermes-plugin",
+    "stars": 0,
+    "category": "dev",
+    "description_en": "Codex dispatch plugin with /codex and /codex-projects commands",
+    "description_ar": "إضافة إرسال Codex مع أوامر /codex و /codex-projects",
+    "url": "https://github.com/sscomp/codex-dispatch-hermes-plugin",
+    "install": "hermes plugins install sscomp/codex-dispatch-hermes-plugin"
+  },
+  {
+    "name": "lancedb-pro-hermes",
+    "full_name": "sscomp/lancedb-pro-hermes-plugin",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "LanceDB long-term memory provider plugin",
+    "description_ar": "ذاكرة طويلة المدى عبر LanceDB",
+    "url": "https://github.com/sscomp/lancedb-pro-hermes-plugin",
+    "install": "hermes plugins install sscomp/lancedb-pro-hermes-plugin"
+  },
+  {
+    "name": "hermes-hippo-memory",
+    "full_name": "rabilrbl/hermes-hippo-memory-provider",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "Hippo Memory integration for Hermes plugin hooks",
+    "description_ar": "دمج ذاكرة Hippo عبر plugin hooks",
+    "url": "https://github.com/rabilrbl/hermes-hippo-memory-provider",
+    "install": "hermes plugins install rabilrbl/hermes-hippo-memory-provider"
+  },
+  {
+    "name": "hermes-reasoning-router",
+    "full_name": "Team-Volt/hermes-reasoning-router-plugin",
+    "stars": 0,
+    "category": "model",
+    "description_en": "Gateway plugin for automatic Discord reasoning-effort routing",
+    "description_ar": "توجيه تلقائي لجهد التفكير عبر Discord",
+    "url": "https://github.com/Team-Volt/hermes-reasoning-router-plugin",
+    "install": "hermes plugins install Team-Volt/hermes-reasoning-router-plugin"
+  },
+  {
+    "name": "hermes-plugin-xmem",
+    "full_name": "xmem-space/hermes-plugin-xmem",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "xmem memory provider — graph-based long-term memory with GraphRAG",
+    "description_ar": "ذاكرة xmem — ذاكرة طويلة المدى مبنية على الرسم البياني مع GraphRAG",
+    "url": "https://github.com/xmem-space/hermes-plugin-xmem",
+    "install": "hermes plugins install xmem-space/hermes-plugin-xmem"
+  },
+  {
+    "name": "hermes-autopilot",
+    "full_name": "T0UGH/hermes-autopilot-plugin",
+    "stars": 0,
+    "category": "platform",
+    "description_en": "Feishu autopilot turn chaining via lark-cli",
+    "description_ar": "طيار آلي لـ Feishu عبر lark-cli",
+    "url": "https://github.com/T0UGH/hermes-autopilot-plugin",
+    "install": "hermes plugins install T0UGH/hermes-autopilot-plugin"
+  },
+  {
+    "name": "notify-attention",
+    "full_name": "andrea9292/notify-attention",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "macOS plugin — plays Glass sound for clarify and approval prompts",
+    "description_ar": "إضافة macOS — تشغل صوت Glass للتنبيهات",
+    "url": "https://github.com/andrea9292/notify-attention",
+    "install": "hermes plugins install andrea9292/notify-attention"
+  },
+  {
+    "name": "hermes-plugin-template",
+    "full_name": "autonomousEnterprises/hermes-plugin-template",
+    "stars": 0,
+    "category": "dev",
+    "description_en": "Build Hermes Agent Plugins that users can install via Git",
+    "description_ar": "قالب لبناء إضافات Hermes Agent قابلة للتثبيت عبر Git",
+    "url": "https://github.com/autonomousEnterprises/hermes-plugin-template",
+    "install": "hermes plugins install autonomousEnterprises/hermes-plugin-template"
+  },
+  {
+    "name": "hermes-memory-ais",
+    "full_name": "rudedoggg/hermes-memory-ais",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "AIS memory plugin — Ed25519 DID-key auth, knowledge graph, temporal reasoning",
+    "description_ar": "ذاكرة AIS — مصادقة Ed25519، رسم بياني معرفي، استدلال زمني",
+    "url": "https://github.com/rudedoggg/hermes-memory-ais",
+    "install": "hermes plugins install rudedoggg/hermes-memory-ais"
+  },
+  {
+    "name": "sigil-hermes",
+    "full_name": "alexander-akhmetov/sigil-hermes",
+    "stars": 0,
+    "category": "observability",
+    "description_en": "Grafana AI observability plugin for Hermes Agent",
+    "description_ar": "مراقبة Grafana AI لـ Hermes Agent",
+    "url": "https://github.com/alexander-akhmetov/sigil-hermes",
+    "install": "hermes plugins install alexander-akhmetov/sigil-hermes"
+  }
+]
