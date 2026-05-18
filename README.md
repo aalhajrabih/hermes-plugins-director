@@ -134,12 +134,12 @@ New plugins are discovered **daily** via GitHub API and automatically added to t
 
 <div dir="rtl" align="center">
 
-**بناه [عبد الله الحج ربيع](https://github.com/aalhajrabih) ❤️**
+**🧩 Hermes Plugins Directory — دليل مجتمعي مفتوح**
 
 </div>
 
 <div align="center">
 
-**Built by [Abdullah Alhaj Rabie](https://github.com/aalhajrabih) ❤️**
+**🧩 Hermes Plugins Directory — Community-driven open directory**
 
 </div>
