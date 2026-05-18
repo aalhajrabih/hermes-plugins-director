@@ -1,5 +1,305 @@
 [
   {
+    "name": "awesome-python",
+    "full_name": "vinta/awesome-python",
+    "stars": 298256,
+    "category": "utility",
+    "description_en": "An opinionated list of Python frameworks, libraries, tools, and resources",
+    "description_ar": "An opinionated list of Python frameworks, libraries, tools, and resources",
+    "url": "https://github.com/vinta/awesome-python",
+    "install": "hermes plugins install vinta/awesome-python"
+  },
+  {
+    "name": "awesome-mcp-servers",
+    "full_name": "punkpeye/awesome-mcp-servers",
+    "stars": 87054,
+    "category": "utility",
+    "description_en": "A collection of MCP servers.",
+    "description_ar": "A collection of MCP servers.",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "install": "hermes plugins install punkpeye/awesome-mcp-servers"
+  },
+  {
+    "name": "cc-switch",
+    "full_name": "farion1231/cc-switch",
+    "stars": 73771,
+    "category": "dev",
+    "description_en": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io",
+    "description_ar": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Gemini CLI & Hermes Agent. Only official website: ccswitch.io",
+    "url": "https://github.com/farion1231/cc-switch",
+    "install": "hermes plugins install farion1231/cc-switch"
+  },
+  {
+    "name": "repomix",
+    "full_name": "yamadashy/repomix",
+    "stars": 25005,
+    "category": "model",
+    "description_en": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C",
+    "description_ar": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C",
+    "url": "https://github.com/yamadashy/repomix",
+    "install": "hermes plugins install yamadashy/repomix"
+  },
+  {
+    "name": "supermemory",
+    "full_name": "supermemoryai/supermemory",
+    "stars": 22602,
+    "category": "memory",
+    "description_en": "Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.",
+    "description_ar": "Memory engine and app that is extremely fast, scalable. The Memory API for the AI era.",
+    "url": "https://github.com/supermemoryai/supermemory",
+    "install": "hermes plugins install supermemoryai/supermemory"
+  },
+  {
+    "name": "planning-with-files",
+    "full_name": "OthmanAdi/planning-with-files",
+    "stars": 21512,
+    "category": "dev",
+    "description_en": "Claude Code skill implementing Manus-style persistent markdown planning — the workflow pattern behind the $2B acquisition.",
+    "description_ar": "Claude Code skill implementing Manus-style persistent markdown planning — the workflow pattern behind the $2B acquisition.",
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "install": "hermes plugins install OthmanAdi/planning-with-files"
+  },
+  {
+    "name": "skills",
+    "full_name": "vercel-labs/skills",
+    "stars": 18968,
+    "category": "utility",
+    "description_en": "The open agent skills tool - npx skills",
+    "description_ar": "The open agent skills tool - npx skills",
+    "url": "https://github.com/vercel-labs/skills",
+    "install": "hermes plugins install vercel-labs/skills"
+  },
+  {
+    "name": "Awesome-GitHub-Repo",
+    "full_name": "Wechat-ggGitHub/Awesome-GitHub-Repo",
+    "stars": 16790,
+    "category": "utility",
+    "description_en": "收集整理 GitHub 上高质量、有趣的开源项目。",
+    "description_ar": "收集整理 GitHub 上高质量、有趣的开源项目。",
+    "url": "https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo",
+    "install": "hermes plugins install Wechat-ggGitHub/Awesome-GitHub-Repo"
+  },
+  {
+    "name": "gbrain",
+    "full_name": "garrytan/gbrain",
+    "stars": 16663,
+    "category": "utility",
+    "description_en": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+    "description_ar": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+    "url": "https://github.com/garrytan/gbrain",
+    "install": "hermes plugins install garrytan/gbrain"
+  },
+  {
+    "name": "claude-skills",
+    "full_name": "alirezarezvani/claude-skills",
+    "stars": 15219,
+    "category": "dev",
+    "description_en": "263+ Claude Code skills & agent plugins for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory.",
+    "description_ar": "263+ Claude Code skills & agent plugins for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory.",
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "install": "hermes plugins install alirezarezvani/claude-skills"
+  },
+  {
+    "name": "Memori",
+    "full_name": "MemoriLabs/Memori",
+    "stars": 14565,
+    "category": "memory",
+    "description_en": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems.",
+    "description_ar": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems.",
+    "url": "https://github.com/MemoriLabs/Memori",
+    "install": "hermes plugins install MemoriLabs/Memori"
+  },
+  {
+    "name": "openhuman",
+    "full_name": "tinyhumansai/openhuman",
+    "stars": 14056,
+    "category": "utility",
+    "description_en": "Your Personal AI super intelligence. Private, Simple and extremely powerful.",
+    "description_ar": "Your Personal AI super intelligence. Private, Simple and extremely powerful.",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "install": "hermes plugins install tinyhumansai/openhuman"
+  },
+  {
+    "name": "awesome-generative-ai",
+    "full_name": "steven2358/awesome-generative-ai",
+    "stars": 12006,
+    "category": "utility",
+    "description_en": "A curated list of modern Generative Artificial Intelligence projects and services",
+    "description_ar": "A curated list of modern Generative Artificial Intelligence projects and services",
+    "url": "https://github.com/steven2358/awesome-generative-ai",
+    "install": "hermes plugins install steven2358/awesome-generative-ai"
+  },
+  {
+    "name": "agentmemory",
+    "full_name": "rohitg00/agentmemory",
+    "stars": 11534,
+    "category": "memory",
+    "description_en": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+    "description_ar": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+    "url": "https://github.com/rohitg00/agentmemory",
+    "install": "hermes plugins install rohitg00/agentmemory"
+  },
+  {
+    "name": "Auto-claude-code-research-in-sleep",
+    "full_name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "stars": 9746,
+    "category": "model",
+    "description_en": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works wi",
+    "description_ar": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works wi",
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "install": "hermes plugins install wanshuiyin/Auto-claude-code-research-in-sleep"
+  },
+  {
+    "name": "MemOS",
+    "full_name": "MemTensor/MemOS",
+    "stars": 9152,
+    "category": "memory",
+    "description_en": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings",
+    "description_ar": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings",
+    "url": "https://github.com/MemTensor/MemOS",
+    "install": "hermes plugins install MemTensor/MemOS"
+  },
+  {
+    "name": "AI-Research-SKILLs",
+    "full_name": "Orchestra-Research/AI-Research-SKILLs",
+    "stars": 8565,
+    "category": "dev",
+    "description_en": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. ",
+    "description_ar": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. ",
+    "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+    "install": "hermes plugins install Orchestra-Research/AI-Research-SKILLs"
+  },
+  {
+    "name": "awesome-prompts",
+    "full_name": "ai-boost/awesome-prompts",
+    "stars": 7921,
+    "category": "utility",
+    "description_en": "Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store. Prompt Engineering, prompt attack & prompt protect. Advanced Prompt Engineering papers.",
+    "description_ar": "Curated list of chatgpt prompts from the top-rated GPTs in the GPTs Store. Prompt Engineering, prompt attack & prompt protect. Advanced Prompt Engineering papers.",
+    "url": "https://github.com/ai-boost/awesome-prompts",
+    "install": "hermes plugins install ai-boost/awesome-prompts"
+  },
+  {
+    "name": "hermes-webui",
+    "full_name": "nesquena/hermes-webui",
+    "stars": 7620,
+    "category": "web",
+    "description_en": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+    "description_ar": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+    "url": "https://github.com/nesquena/hermes-webui",
+    "install": "hermes plugins install nesquena/hermes-webui"
+  },
+  {
+    "name": "evolver",
+    "full_name": "EvoMap/evolver",
+    "stars": 7466,
+    "category": "agent",
+    "description_en": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
+    "description_ar": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
+    "url": "https://github.com/EvoMap/evolver",
+    "install": "hermes plugins install EvoMap/evolver"
+  },
+  {
+    "name": "ClawRouter",
+    "full_name": "BlockRunAI/ClawRouter",
+    "stars": 6476,
+    "category": "model",
+    "description_en": "The agent-native LLM router for OpenClaw. 41+ models, <1ms routing, USDC payments on Base & Solana via x402.",
+    "description_ar": "The agent-native LLM router for OpenClaw. 41+ models, <1ms routing, USDC payments on Base & Solana via x402.",
+    "url": "https://github.com/BlockRunAI/ClawRouter",
+    "install": "hermes plugins install BlockRunAI/ClawRouter"
+  },
+  {
+    "name": "Awesome-AITools",
+    "full_name": "ikaijua/Awesome-AITools",
+    "stars": 5938,
+    "category": "utility",
+    "description_en": "Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相关的实用工具，欢迎提交pull requests",
+    "description_ar": "Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相关的实用工具，欢迎提交pull requests",
+    "url": "https://github.com/ikaijua/Awesome-AITools",
+    "install": "hermes plugins install ikaijua/Awesome-AITools"
+  },
+  {
+    "name": "hermes-workspace",
+    "full_name": "outsourc-e/hermes-workspace",
+    "stars": 4396,
+    "category": "memory",
+    "description_en": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector.",
+    "description_ar": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector.",
+    "url": "https://github.com/outsourc-e/hermes-workspace",
+    "install": "hermes plugins install outsourc-e/hermes-workspace"
+  },
+  {
+    "name": "awesome-opensource-ai",
+    "full_name": "alvinreal/awesome-opensource-ai",
+    "stars": 3611,
+    "category": "model",
+    "description_en": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure.",
+    "description_ar": "Curated list of the best truly open-source AI projects, models, tools, and infrastructure.",
+    "url": "https://github.com/alvinreal/awesome-opensource-ai",
+    "install": "hermes plugins install alvinreal/awesome-opensource-ai"
+  },
+  {
+    "name": "MetaClaw",
+    "full_name": "aiming-lab/MetaClaw",
+    "stars": 3388,
+    "category": "agent",
+    "description_en": "🦞 Just talk to your agent — it learns and EVOLVES 🧬.",
+    "description_ar": "🦞 Just talk to your agent — it learns and EVOLVES 🧬.",
+    "url": "https://github.com/aiming-lab/MetaClaw",
+    "install": "hermes plugins install aiming-lab/MetaClaw"
+  },
+  {
+    "name": "superpowers-zh",
+    "full_name": "jnMetaCode/superpowers-zh",
+    "stars": 3341,
+    "category": "dev",
+    "description_en": "🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活",
+    "description_ar": "🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活",
+    "url": "https://github.com/jnMetaCode/superpowers-zh",
+    "install": "hermes plugins install jnMetaCode/superpowers-zh"
+  },
+  {
+    "name": "awesome-hermes-agent",
+    "full_name": "0xNyk/awesome-hermes-agent",
+    "stars": 3118,
+    "category": "web",
+    "description_en": "A curated list of awesome skills, tools, integrations, and resources for Hermes Agent by Nous Research",
+    "description_ar": "A curated list of awesome skills, tools, integrations, and resources for Hermes Agent by Nous Research",
+    "url": "https://github.com/0xNyk/awesome-hermes-agent",
+    "install": "hermes plugins install 0xNyk/awesome-hermes-agent"
+  },
+  {
+    "name": "qiushi-skill",
+    "full_name": "HughYau/qiushi-skill",
+    "stars": 3098,
+    "category": "dashboard",
+    "description_en": "求是Skill——从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具武装AI大脑。Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done",
+    "description_ar": "求是Skill——从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具武装AI大脑。Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done",
+    "url": "https://github.com/HughYau/qiushi-skill",
+    "install": "hermes plugins install HughYau/qiushi-skill"
+  },
+  {
+    "name": "TencentDB-Agent-Memory",
+    "full_name": "Tencent/TencentDB-Agent-Memory",
+    "stars": 3063,
+    "category": "memory",
+    "description_en": "TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline, with zero external API dependencies.",
+    "description_ar": "TencentDB Agent Memory delivers fully local long-term memory for AI Agents via a 4-tier progressive pipeline, with zero external API dependencies.",
+    "url": "https://github.com/Tencent/TencentDB-Agent-Memory",
+    "install": "hermes plugins install Tencent/TencentDB-Agent-Memory"
+  },
+  {
+    "name": "awesome-ChatGPT-repositories",
+    "full_name": "taishi-i/awesome-ChatGPT-repositories",
+    "stars": 3017,
+    "category": "dev",
+    "description_en": "A curated list of resources dedicated to open source GitHub repositories related to ChatGPT, OpenAI API, and Codex.Searchable via Claude Code skills.",
+    "description_ar": "A curated list of resources dedicated to open source GitHub repositories related to ChatGPT, OpenAI API, and Codex.Searchable via Claude Code skills.",
+    "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
+    "install": "hermes plugins install taishi-i/awesome-ChatGPT-repositories"
+  },
+  {
     "name": "hermes-lcm",
     "full_name": "stephenschoettler/hermes-lcm",
     "stars": 526,
@@ -128,6 +428,16 @@
     "description_ar": "لوحة تحكم HermesWorld لـ Hermes Agent",
     "url": "https://github.com/outsourc-e/hermesworld",
     "install": "hermes plugins install outsourc-e/hermesworld"
+  },
+  {
+    "name": "web-search-plus",
+    "full_name": "robbyczgw-cla/web-search-plus",
+    "stars": 21,
+    "category": "web",
+    "description_en": "Flagship multi-provider search and extraction stack for OpenClaw, Hermes Agent, MCP clients, and native plugins.",
+    "description_ar": "Flagship multi-provider search and extraction stack for OpenClaw, Hermes Agent, MCP clients, and native plugins.",
+    "url": "https://github.com/robbyczgw-cla/web-search-plus",
+    "install": "hermes plugins install robbyczgw-cla/web-search-plus"
   },
   {
     "name": "hermes-local-rig-accounting",
@@ -350,6 +660,16 @@
     "install": "hermes plugins install intertwine/hermes-observational-memory"
   },
   {
+    "name": "Heimdall-SL-Hermes-Agent",
+    "full_name": "hrabanazviking/Heimdall-SL-Hermes-Agent",
+    "stars": 3,
+    "category": "observability",
+    "description_en": "Heimdall Second Life Hermes Agent — The Watchman at the Bifröst 🛡️. Autonomous Second Life Agent for the Gridweaver. A Norse Pagan Modern Viking plugin for Hermes AI Agent to log into and interact in ",
+    "description_ar": "Heimdall Second Life Hermes Agent — The Watchman at the Bifröst 🛡️. Autonomous Second Life Agent for the Gridweaver. A Norse Pagan Modern Viking plugin for Hermes AI Agent to log into and interact in ",
+    "url": "https://github.com/hrabanazviking/Heimdall-SL-Hermes-Agent",
+    "install": "hermes plugins install hrabanazviking/Heimdall-SL-Hermes-Agent"
+  },
+  {
     "name": "hermes-brave-search",
     "full_name": "rabilrbl/hermes-brave-search-plugin",
     "stars": 2,
@@ -358,6 +678,16 @@
     "description_ar": "تفعيل بحث Brave في Hermes Agent",
     "url": "https://github.com/rabilrbl/hermes-brave-search-plugin",
     "install": "hermes plugins install rabilrbl/hermes-brave-search-plugin"
+  },
+  {
+    "name": "hermes-bort",
+    "full_name": "BORT-AGENTS/hermes-bort",
+    "stars": 2,
+    "category": "memory",
+    "description_en": "Hermes Agent plugin for BORT (BAP-578) agent NFTs on BNB Smart Chain: multi-source reads, operator-signed writes, portable IPFS-anchored memory.",
+    "description_ar": "Hermes Agent plugin for BORT (BAP-578) agent NFTs on BNB Smart Chain: multi-source reads, operator-signed writes, portable IPFS-anchored memory.",
+    "url": "https://github.com/BORT-AGENTS/hermes-bort",
+    "install": "hermes plugins install BORT-AGENTS/hermes-bort"
   },
   {
     "name": "hermes-evol",
@@ -408,6 +738,36 @@
     "description_ar": "تنسيق عدة وكلاء opencode في git worktrees مع دورات منفذ/مراجع",
     "url": "https://github.com/that-ambuj/hermes-opencode",
     "install": "hermes plugins install that-ambuj/hermes-opencode"
+  },
+  {
+    "name": "quantum-messenger-hermes-channel",
+    "full_name": "outx-sec/quantum-messenger-hermes-channel",
+    "stars": 1,
+    "category": "utility",
+    "description_en": "Hermes platform plugin for China Telecom Quantum Messenger custom session bots",
+    "description_ar": "Hermes platform plugin for China Telecom Quantum Messenger custom session bots",
+    "url": "https://github.com/outx-sec/quantum-messenger-hermes-channel",
+    "install": "hermes plugins install outx-sec/quantum-messenger-hermes-channel"
+  },
+  {
+    "name": "DiscordCrypto",
+    "full_name": "HermesBotApp/DiscordCrypto",
+    "stars": 1,
+    "category": "observability",
+    "description_en": "This project is a Hermes bot plugin designed to provide you a realtime feedback about the price of cryptocurrency on your own Discord server.",
+    "description_ar": "This project is a Hermes bot plugin designed to provide you a realtime feedback about the price of cryptocurrency on your own Discord server.",
+    "url": "https://github.com/HermesBotApp/DiscordCrypto",
+    "install": "hermes plugins install HermesBotApp/DiscordCrypto"
+  },
+  {
+    "name": "DiscordWelcomer",
+    "full_name": "HermesBotApp/DiscordWelcomer",
+    "stars": 1,
+    "category": "platform",
+    "description_en": "Say hello to your new Discord members using this hermes plugin. Fully customize your embed message with an image, a color, a title and a content.",
+    "description_ar": "Say hello to your new Discord members using this hermes plugin. Fully customize your embed message with an image, a color, a title and a content.",
+    "url": "https://github.com/HermesBotApp/DiscordWelcomer",
+    "install": "hermes plugins install HermesBotApp/DiscordWelcomer"
   },
   {
     "name": "qdrant-hermes",
@@ -608,5 +968,75 @@
     "description_ar": "مراقبة Grafana AI لـ Hermes Agent",
     "url": "https://github.com/alexander-akhmetov/sigil-hermes",
     "install": "hermes plugins install alexander-akhmetov/sigil-hermes"
+  },
+  {
+    "name": "MessageMaker",
+    "full_name": "NemesChris/MessageMaker",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "Message maker for RMXP Hermes Plugin",
+    "description_ar": "Message maker for RMXP Hermes Plugin",
+    "url": "https://github.com/NemesChris/MessageMaker",
+    "install": "hermes plugins install NemesChris/MessageMaker"
+  },
+  {
+    "name": "nami-core",
+    "full_name": "paopaonyapi-creator/nami-core",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "Unified agentic system: Hermes brain + Harness control + 9 worker plugins",
+    "description_ar": "Unified agentic system: Hermes brain + Harness control + 9 worker plugins",
+    "url": "https://github.com/paopaonyapi-creator/nami-core",
+    "install": "hermes plugins install paopaonyapi-creator/nami-core"
+  },
+  {
+    "name": "notify-tink",
+    "full_name": "andrea9292/notify-tink",
+    "stars": 0,
+    "category": "utility",
+    "description_en": "Hermes macOS plugin that plays Tink for long-turn completion alerts.",
+    "description_ar": "Hermes macOS plugin that plays Tink for long-turn completion alerts.",
+    "url": "https://github.com/andrea9292/notify-tink",
+    "install": "hermes plugins install andrea9292/notify-tink"
+  },
+  {
+    "name": "hermes-browser-workspace",
+    "full_name": "vince-winkintel/hermes-browser-workspace",
+    "stars": 0,
+    "category": "web",
+    "description_en": "Hermes plugin for adaptive browser automation workspaces, reviewed helpers, and domain skills",
+    "description_ar": "Hermes plugin for adaptive browser automation workspaces, reviewed helpers, and domain skills",
+    "url": "https://github.com/vince-winkintel/hermes-browser-workspace",
+    "install": "hermes plugins install vince-winkintel/hermes-browser-workspace"
+  },
+  {
+    "name": "hermes-self-improvement",
+    "full_name": "ryonakae/hermes-self-improvement",
+    "stars": 0,
+    "category": "memory",
+    "description_en": "DSPy/GEPA-powered self-improvement plugin for Hermes Agent skills, memory, and evaluator prompts.",
+    "description_ar": "DSPy/GEPA-powered self-improvement plugin for Hermes Agent skills, memory, and evaluator prompts.",
+    "url": "https://github.com/ryonakae/hermes-self-improvement",
+    "install": "hermes plugins install ryonakae/hermes-self-improvement"
+  },
+  {
+    "name": "hermoonshotes",
+    "full_name": "Librazy/hermoonshotes",
+    "stars": 0,
+    "category": "web",
+    "description_en": "Hermes Agent plugin providing web search and formula tools powered by Moonshot/Kimi AI",
+    "description_ar": "Hermes Agent plugin providing web search and formula tools powered by Moonshot/Kimi AI",
+    "url": "https://github.com/Librazy/hermoonshotes",
+    "install": "hermes plugins install Librazy/hermoonshotes"
+  },
+  {
+    "name": "Hermes-Translator",
+    "full_name": "GetOlympus/Hermes-Translator",
+    "stars": 0,
+    "category": "web",
+    "description_en": "Ἑρμῆς — Olympus Hermes Translator is a bundle used to translate all messages from your WordPress website, its plugins and Olympus bundles.",
+    "description_ar": "Ἑρμῆς — Olympus Hermes Translator is a bundle used to translate all messages from your WordPress website, its plugins and Olympus bundles.",
+    "url": "https://github.com/GetOlympus/Hermes-Translator",
+    "install": "hermes plugins install GetOlympus/Hermes-Translator"
   }
 ]
